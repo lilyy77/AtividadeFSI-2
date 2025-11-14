@@ -1,0 +1,107 @@
+/* RESET & FONTE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Yrsa', serif;
+}
+
+/* NAVBAR (MESMA DAS OUTRAS PÁGINAS) */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #0099cc;
+  color: white;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* pseudo-classe */
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.active {
+  border-bottom: 2px solid white;
+}
+
+/* CONTEÚDO */
+.contact-container {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact-container h1 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #006b8c;
+}
+
+/* GRID DOS CONTATOS */
+.contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.contact-box {
+  width: 250px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+  transition: transform .3s;
+}
+
+/* Hover com pseudo-classe */
+.contact-box:hover {
+  transform: scale(1.05);
+}
+
+.contact-box h2 {
+  color: #0099cc;
+  margin-bottom: 10px;
+}
+
+.contact-box a {
+  color: #006b8c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hover do link com pseudo-classe */
+.contact-box a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 50px;
+  text-align: center;
+  padding: 15px;
+  background: #0099cc;
+  color: white;
+  font-weight: bold;
+}
+
+/* RESPONSIVO */
+@media (max-width: 650px) {
+  .contact-box {
+    width: 90%;
+  }
+}

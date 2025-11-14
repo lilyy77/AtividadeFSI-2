@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* BOX MODEL */
+  font-family: 'Yrsa', serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex; /* FLEXBOX */
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #0099cc;
+  color: white;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Pseudo-classe */
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.active {
+  border-bottom: 2px solid white;
+}
+
+/* Hero Section */
+.hero {
+  display: flex; /* FLEXBOX */
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.hero-text {
+  max-width: 450px;
+  padding: 20px;
+}
+
+.hero-logo {
+  width: 250px;
+  border-radius: 12px;
+}
+
+/* Botão */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #0099cc;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hover do botão (pseudo-classe) */
+.btn:hover {
+  background: #006b8c;
+}
+
+/* Destinos */
+.destinos {
+  text-align: center;
+  padding: 50px 0;
+}
+
+.cards {
+  display: flex; /* FLEXBOX */
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 20px;
+}
+
+.card {
+  width: 250px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+  padding: 15px;
+  transition: transform .3s;
+}
+
+/* Pseudo-classe hover */
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+/* FORMULÁRIO */
+.form-section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,.1);
+}
+
+.form-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00695c;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea {
+  padding: 10px;
+  border: 1.5px solid #00695c;
+  border-radius: 6px;
+}
+
+/* pseudo-classes obrigatórias */
+.form-container input:focus,
+.form-container textarea:focus,
+.form-container select:focus {
+  border-color: #004d40;
+  box-shadow: 0 0 6px #004d40;
+}
+
+/* Botão */
+.btn {
+  background: #00695c;
+  color: white;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: .3s;
+}
+.btn:hover {
+  background: #004d40;
+}
+
+/* EXEMPLOS */
+.exemplos {
+  text-align: center;
+  margin: 40px auto;
+  padding: 20px;
+  background: #e0f2f1;
+  max-width: 700px;
+  border-radius: 8px;
+}
+
+/* Responsivo */
+@media (max-width: 650px) {
+  .form-section {
+    margin: 20px;
+    padding: 20px;
+  }
+}

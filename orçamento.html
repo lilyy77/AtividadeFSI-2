@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orçamento - Mundo à Vista</title>
+  <link href="https://fonts.googleapis.com/css2?family=Yrsa:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="S.css">
+</head>
+
+<body>
+  <!-- NAVBAR PADRÃO -->
+  <header class="navbar">
+    <span class="logo">Mundo à Vista</span>
+    <nav>
+      <ul>
+        <li><a href="home.html">Início</a></li>
+        <li><a href="destinos.html">Destinos</a></li>
+        <li><a class="active" href="orcamento.html">Orçamento</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- FORMULÁRIO -->
+  <section class="form-section">
+    <h2>Monte seu Orçamento de Viagem </h2>
+
+    <form class="form-container">
+      <label>Nome completo:</label>
+      <input type="text" required>
+
+      <label>WhatsApp ou E-mail:</label>
+      <input type="text" required>
+
+      <label>Cidade de origem:</label>
+      <input type="text" required>
+
+      <label>Destino desejado:</label>
+      <input type="text" required>
+
+      <label>Data da viagem:</label>
+      <input type="date" required>
+
+      <label>Quantidade de dias:</label>
+      <input type="number" min="1" required>
+
+      <label>Número de pessoas:</label>
+      <input type="number" min="1" required>
+
+      <label>Tipo de hospedagem:</label>
+      <select>
+        <option>Hotel</option>
+        <option>Pousada</option>
+        <option>Resort</option>
+        <option>Casa / Chalé</option>
+      </select>
+
+      <label>Preferência de viagem:</label>
+      <select>
+        <option>Econômica</option>
+        <option>Família</option>
+        <option>Luxo</option>
+      </select>
+
+      <label>Observações:</label>
+      <textarea rows="4" placeholder="Ex: Quero incluir passeios..."></textarea>
+
+      <button class="btn" type="submit">Enviar Pedido </button>
+    </form>
+  </section>
+
+  <!-- EXEMPLOS -->
+  <section class="exemplos">
+    <h3>Exemplos de Pacotes</h3>
+    <p> Rio de Janeiro (4 dias) — R$ 1.200/pessoa</p>
+    <p> Porto de Galinhas (7 dias) — R$ 2.800/pessoa</p>
+    <p> Maldivas (5 dias) — R$ 12.000/pessoa</p>
+  </section>
+
+</body>
+
+</html>
